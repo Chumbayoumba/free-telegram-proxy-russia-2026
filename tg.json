@@ -18,15 +18,21 @@
     "type": "mtproto"
   },
   {
+    "server": "tg6.turboass.live",
+    "port": 443,
+    "secret": "ee7dc49d6324c1013b0f53382ef12cc1107467362e747572626f6173732e6c697665",
+    "type": "mtproto"
+  },
+  {
     "server": "super.alotaxi.info",
     "port": 4515,
     "secret": "eee9a4f23b1d768c04a8d7f39120ca5b6e6d61782e7275",
     "type": "mtproto"
   },
   {
-    "server": "tg6.turboass.live",
+    "server": "host.white-dns.info",
     "port": 443,
-    "secret": "ee7dc49d6324c1013b0f53382ef12cc1107467362e747572626f6173732e6c697665",
+    "secret": "ee3e85aac6e7bcc0ba3847479bff8ef2a4",
     "type": "mtproto"
   },
   {
@@ -42,15 +48,9 @@
     "type": "mtproto"
   },
   {
-    "server": "ultra.mishutkin.click",
-    "port": 443,
-    "secret": "eed02e349163d9ea4376a2ae6a94fc550b64726976652e676f6f676c652e636f6d",
-    "type": "mtproto"
-  },
-  {
-    "server": "dns.dnsrender.info",
-    "port": 443,
-    "secret": "ee79e344818749bd7ac519130220c25d09",
+    "server": "212.47.236.50",
+    "port": 38443,
+    "secret": "ddca11911c0de0faffec7edbada55cab1e",
     "type": "mtproto"
   },
   {
