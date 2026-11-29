@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:25:10+00:00",
+  "updated": "2026-11-29T16:55:46+00:00",
   "country": "RU",
   "checked_from": "RU",
   "type": "mtproto",
@@ -13,8 +13,18 @@
       "secret": "ee3e85aac6e7bcc0ba3847479bff8ef2a4",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 41,
+      "ping_ms": 153,
       "tg_url": "https://t.me/proxy?server=host.white-dns.info&port=443&secret=ee3e85aac6e7bcc0ba3847479bff8ef2a4"
+    },
+    {
+      "server": "html.geo-cdn.ru",
+      "host": "html.geo-cdn.ru",
+      "port": 443,
+      "secret": "ee79e344818749bd7ac519130220c25d09",
+      "type": "mtproto",
+      "country": "RU",
+      "ping_ms": 56,
+      "tg_url": "https://t.me/proxy?server=html.geo-cdn.ru&port=443&secret=ee79e344818749bd7ac519130220c25d09"
     },
     {
       "server": "amsterdam.geodns.info",
@@ -23,7 +33,7 @@
       "secret": "ee79e344818749bd7ac519130220c25d09",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 51,
+      "ping_ms": 56,
       "tg_url": "https://t.me/proxy?server=amsterdam.geodns.info&port=443&secret=ee79e344818749bd7ac519130220c25d09"
     },
     {
@@ -33,7 +43,7 @@
       "secret": "eee9a4f23b1d768c04a8d7f39120ca5b6e6d61782e7275",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 64,
+      "ping_ms": 71,
       "tg_url": "https://t.me/proxy?server=super.alotaxi.info&port=4515&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e6d61782e7275"
     },
     {
@@ -43,7 +53,7 @@
       "secret": "ee7dc49d6324c1013b0f53382ef12cc1107467362e747572626f6173732e6c697665",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 51,
+      "ping_ms": 104,
       "tg_url": "https://t.me/proxy?server=tg6.turboass.live&port=443&secret=ee7dc49d6324c1013b0f53382ef12cc1107467362e747572626f6173732e6c697665"
     },
     {
@@ -53,18 +63,18 @@
       "secret": "ee79e344818749bd7ac519130220c25d09",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 40,
+      "ping_ms": 94,
       "tg_url": "https://t.me/proxy?server=dns.dnsrender.info&port=443&secret=ee79e344818749bd7ac519130220c25d09"
     },
     {
-      "server": "html.geo-cdn.ru",
-      "host": "html.geo-cdn.ru",
+      "server": "marble.lite64.click",
+      "host": "marble.lite64.click",
       "port": 443,
-      "secret": "ee79e344818749bd7ac519130220c25d09",
+      "secret": "ee3af44f54fb6bb24e664d38ffb1a781196d6172626c652e6c69746536342e636c69636b",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 45,
-      "tg_url": "https://t.me/proxy?server=html.geo-cdn.ru&port=443&secret=ee79e344818749bd7ac519130220c25d09"
+      "ping_ms": 67,
+      "tg_url": "https://t.me/proxy?server=marble.lite64.click&port=443&secret=ee3af44f54fb6bb24e664d38ffb1a781196d6172626c652e6c69746536342e636c69636b"
     },
     {
       "server": "ppl.vpnpplvpn.top",
@@ -73,7 +83,7 @@
       "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 49,
+      "ping_ms": 6,
       "tg_url": "https://t.me/proxy?server=ppl.vpnpplvpn.top&port=8443&secret=ddbd7949ea22934a3af773233bd1e6cd87"
     },
     {
@@ -83,7 +93,7 @@
       "secret": "ddca11911c0de0faffec7edbada55cab1e",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 55,
+      "ping_ms": 52,
       "tg_url": "https://t.me/proxy?server=51.158.187.113&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e"
     },
     {
@@ -93,18 +103,8 @@
       "secret": "ddca11911c0de0faffec7edbada55cab1e",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 49,
+      "ping_ms": 51,
       "tg_url": "https://t.me/proxy?server=212.47.236.50&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e"
-    },
-    {
-      "server": "186.246.4.174",
-      "host": "186.246.4.174",
-      "port": 8443,
-      "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
-      "type": "mtproto",
-      "country": "RU",
-      "ping_ms": 1,
-      "tg_url": "https://t.me/proxy?server=186.246.4.174&port=8443&secret=ddbd7949ea22934a3af773233bd1e6cd87"
     }
   ]
 }

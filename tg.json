@@ -6,6 +6,12 @@
     "type": "mtproto"
   },
   {
+    "server": "html.geo-cdn.ru",
+    "port": 443,
+    "secret": "ee79e344818749bd7ac519130220c25d09",
+    "type": "mtproto"
+  },
+  {
     "server": "amsterdam.geodns.info",
     "port": 443,
     "secret": "ee79e344818749bd7ac519130220c25d09",
@@ -30,9 +36,9 @@
     "type": "mtproto"
   },
   {
-    "server": "html.geo-cdn.ru",
+    "server": "marble.lite64.click",
     "port": 443,
-    "secret": "ee79e344818749bd7ac519130220c25d09",
+    "secret": "ee3af44f54fb6bb24e664d38ffb1a781196d6172626c652e6c69746536342e636c69636b",
     "type": "mtproto"
   },
   {
@@ -51,12 +57,6 @@
     "server": "212.47.236.50",
     "port": 38443,
     "secret": "ddca11911c0de0faffec7edbada55cab1e",
-    "type": "mtproto"
-  },
-  {
-    "server": "186.246.4.174",
-    "port": 8443,
-    "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
     "type": "mtproto"
   }
 ]
