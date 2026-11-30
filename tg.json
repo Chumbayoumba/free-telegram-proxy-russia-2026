@@ -1,12 +1,12 @@
 [
   {
-    "server": "html.geo-cdn.ru",
+    "server": "host.white-dns.info",
     "port": 443,
-    "secret": "ee79e344818749bd7ac519130220c25d09",
+    "secret": "ee3e85aac6e7bcc0ba3847479bff8ef2a4",
     "type": "mtproto"
   },
   {
-    "server": "dns.dnsrender.info",
+    "server": "html.geo-cdn.ru",
     "port": 443,
     "secret": "ee79e344818749bd7ac519130220c25d09",
     "type": "mtproto"
@@ -30,9 +30,21 @@
     "type": "mtproto"
   },
   {
+    "server": "vega.mishutkin.click",
+    "port": 443,
+    "secret": "ee345c73a3e29b1aedb2241db7f12058fd766567612e6d69736875746b696e2e636c69636b",
+    "type": "mtproto"
+  },
+  {
     "server": "edge.turboass.live",
     "port": 443,
     "secret": "ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
+    "type": "mtproto"
+  },
+  {
+    "server": "cirrus.lite64.xyz",
+    "port": 443,
+    "secret": "eec656b30311471670aee8d5e41bd6bd836c69746536342e73697465",
     "type": "mtproto"
   },
   {
@@ -42,21 +54,9 @@
     "type": "mtproto"
   },
   {
-    "server": "ppl.vpnpplvpn.top",
-    "port": 8443,
-    "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
-    "type": "mtproto"
-  },
-  {
-    "server": "51.158.187.113",
-    "port": 38443,
-    "secret": "ddca11911c0de0faffec7edbada55cab1e",
-    "type": "mtproto"
-  },
-  {
-    "server": "212.47.236.50",
-    "port": 38443,
-    "secret": "ddca11911c0de0faffec7edbada55cab1e",
+    "server": "pulse.mtp.mom",
+    "port": 443,
+    "secret": "eec2a574b834962003d0d0ecf7fe9071e1786170692e6f7a6f6e2e7275",
     "type": "mtproto"
   }
 ]
