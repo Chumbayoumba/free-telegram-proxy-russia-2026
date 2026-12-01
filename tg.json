@@ -1,26 +1,14 @@
 [
   {
+    "server": "edge.turboass.live",
+    "port": 443,
+    "secret": "ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
+    "type": "mtproto"
+  },
+  {
     "server": "html.geo-cdn.ru",
     "port": 443,
     "secret": "ee79e344818749bd7ac519130220c25d09",
-    "type": "mtproto"
-  },
-  {
-    "server": "dns.dnsrender.info",
-    "port": 443,
-    "secret": "ee79e344818749bd7ac519130220c25d09",
-    "type": "mtproto"
-  },
-  {
-    "server": "amsterdam.geodns.info",
-    "port": 443,
-    "secret": "ee79e344818749bd7ac519130220c25d09",
-    "type": "mtproto"
-  },
-  {
-    "server": "super.alotaxi.info",
-    "port": 4515,
-    "secret": "eee9a4f23b1d768c04a8d7f39120ca5b6e6d61782e7275",
     "type": "mtproto"
   },
   {
@@ -30,33 +18,45 @@
     "type": "mtproto"
   },
   {
-    "server": "cirrus.lite64.xyz",
+    "server": "dns.dnsrender.info",
     "port": 443,
-    "secret": "eec656b30311471670aee8d5e41bd6bd836c69746536342e73697465",
-    "type": "mtproto"
-  },
-  {
-    "server": "edge.turboass.live",
-    "port": 443,
-    "secret": "ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
-    "type": "mtproto"
-  },
-  {
-    "server": "echo.lite64.xyz",
-    "port": 443,
-    "secret": "ee236260970e6f0e824d88f8d443a912b46c69746536342e73697465",
-    "type": "mtproto"
-  },
-  {
-    "server": "marble.lite64.click",
-    "port": 443,
-    "secret": "ee3af44f54fb6bb24e664d38ffb1a781196d6172626c652e6c69746536342e636c69636b",
+    "secret": "ee79e344818749bd7ac519130220c25d09",
     "type": "mtproto"
   },
   {
     "server": "186.246.4.174",
     "port": 8443,
     "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
+    "type": "mtproto"
+  },
+  {
+    "server": "ppl.vpnpplvpn.top",
+    "port": 8443,
+    "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
+    "type": "mtproto"
+  },
+  {
+    "server": "51.158.187.113",
+    "port": 38443,
+    "secret": "ddca11911c0de0faffec7edbada55cab1e",
+    "type": "mtproto"
+  },
+  {
+    "server": "212.47.236.50",
+    "port": 38443,
+    "secret": "ddca11911c0de0faffec7edbada55cab1e",
+    "type": "mtproto"
+  },
+  {
+    "server": "cdn.divpal.com",
+    "port": 8443,
+    "secret": "dd71889eb517157210d61df330a5f11d95",
+    "type": "mtproto"
+  },
+  {
+    "server": "37.49.229.43",
+    "port": 8443,
+    "secret": "dd71889eb517157210d61df330a5f11d95",
     "type": "mtproto"
   }
 ]
