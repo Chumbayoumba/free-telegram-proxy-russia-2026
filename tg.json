@@ -1,8 +1,8 @@
 [
   {
-    "server": "html.geo-cdn.ru",
+    "server": "host.white-dns.info",
     "port": 443,
-    "secret": "ee79e344818749bd7ac519130220c25d09",
+    "secret": "ee3e85aac6e7bcc0ba3847479bff8ef2a4",
     "type": "mtproto"
   },
   {
@@ -12,9 +12,15 @@
     "type": "mtproto"
   },
   {
-    "server": "edge.turboass.live",
+    "server": "amsterdam.geodns.info",
     "port": 443,
-    "secret": "ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
+    "secret": "ee79e344818749bd7ac519130220c25d09",
+    "type": "mtproto"
+  },
+  {
+    "server": "html.geo-cdn.ru",
+    "port": 443,
+    "secret": "ee79e344818749bd7ac519130220c25d09",
     "type": "mtproto"
   },
   {
@@ -51,12 +57,6 @@
     "server": "cdn.divpal.com",
     "port": 8443,
     "secret": "dd71889eb517157210d61df330a5f11d95",
-    "type": "mtproto"
-  },
-  {
-    "server": "145.79.7.181",
-    "port": 8443,
-    "secret": "dd7fd89aa5690699c1375b20a11b6b75ba",
     "type": "mtproto"
   }
 ]
