@@ -1,14 +1,14 @@
 # Free Telegram MTProto Proxy List 2026 — Russia
 # Checked from a Russian server. Format: host:port:secret
-# Updated: 2026-12-05T13:26:15+00:00
+# Updated: 2026-12-05T21:40:48+00:00
 # Fresh proxies every hour: https://t.me/+Si9-YyVaQTU1MjAy
-host.white-dns.info:443:ee3e85aac6e7bcc0ba3847479bff8ef2a4
+amsterdam.geodns.info:443:ee79e344818749bd7ac519130220c25d09
 mkima.davay.click:443:ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b
 31.130.133.59:443:ee79612e72754283dd67718731403044
+host.white-dns.info:443:ee3e85aac6e7bcc0ba3847479bff8ef2a4
+html.geo-cdn.ru:443:ee79e344818749bd7ac519130220c25d09
 cdn.turboass.live:443:ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665
+edge.turboass.live:443:ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665
 66.206.25.194:443:ddc2100744c7c9f87ce4c23e061499cd04
 186.246.4.174:8443:ddbd7949ea22934a3af773233bd1e6cd87
 ppl.vpnpplvpn.top:8443:ddbd7949ea22934a3af773233bd1e6cd87
-51.158.187.113:38443:ddca11911c0de0faffec7edbada55cab1e
-212.47.236.50:38443:ddca11911c0de0faffec7edbada55cab1e
-cdn.divpal.com:8443:dd71889eb517157210d61df330a5f11d95
