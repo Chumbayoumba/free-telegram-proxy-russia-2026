@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:26:13+00:00",
+  "updated": "2026-12-06T21:43:57+00:00",
   "country": "RU",
   "checked_from": "RU",
   "type": "mtproto",
@@ -13,18 +13,8 @@
       "secret": "ee3e85aac6e7bcc0ba3847479bff8ef2a4",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 48,
+      "ping_ms": 129,
       "tg_url": "https://t.me/proxy?server=host.white-dns.info&port=443&secret=ee3e85aac6e7bcc0ba3847479bff8ef2a4"
-    },
-    {
-      "server": "dns.dnsrender.info",
-      "host": "dns.dnsrender.info",
-      "port": 443,
-      "secret": "ee79e344818749bd7ac519130220c25d09",
-      "type": "mtproto",
-      "country": "RU",
-      "ping_ms": 51,
-      "tg_url": "https://t.me/proxy?server=dns.dnsrender.info&port=443&secret=ee79e344818749bd7ac519130220c25d09"
     },
     {
       "server": "31.130.133.59",
@@ -33,7 +23,7 @@
       "secret": "ee79612e72754283dd67718731403044",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 46,
+      "ping_ms": 45,
       "tg_url": "https://t.me/proxy?server=31.130.133.59&port=443&secret=ee79612e72754283dd67718731403044"
     },
     {
@@ -43,8 +33,28 @@
       "secret": "ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 52,
+      "ping_ms": 135,
       "tg_url": "https://t.me/proxy?server=cdn.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665"
+    },
+    {
+      "server": "54.93.154.243",
+      "host": "54.93.154.243",
+      "port": 443,
+      "secret": "eea960c627c9977dcc34bf38a92785a1d97777772e6177732e636f6d",
+      "type": "mtproto",
+      "country": "RU",
+      "ping_ms": 40,
+      "tg_url": "https://t.me/proxy?server=54.93.154.243&port=443&secret=eea960c627c9977dcc34bf38a92785a1d97777772e6177732e636f6d"
+    },
+    {
+      "server": "amsterdam.geodns.info",
+      "host": "amsterdam.geodns.info",
+      "port": 443,
+      "secret": "ee79e344818749bd7ac519130220c25d09",
+      "type": "mtproto",
+      "country": "RU",
+      "ping_ms": 55,
+      "tg_url": "https://t.me/proxy?server=amsterdam.geodns.info&port=443&secret=ee79e344818749bd7ac519130220c25d09"
     },
     {
       "server": "html.geo-cdn.ru",
@@ -53,7 +63,7 @@
       "secret": "ee79e344818749bd7ac519130220c25d09",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 68,
+      "ping_ms": 56,
       "tg_url": "https://t.me/proxy?server=html.geo-cdn.ru&port=443&secret=ee79e344818749bd7ac519130220c25d09"
     },
     {
@@ -63,7 +73,7 @@
       "secret": "ddc2100744c7c9f87ce4c23e061499cd04",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 37,
+      "ping_ms": 40,
       "tg_url": "https://t.me/proxy?server=66.206.25.194&port=443&secret=ddc2100744c7c9f87ce4c23e061499cd04"
     },
     {
@@ -73,8 +83,18 @@
       "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 3,
+      "ping_ms": 4,
       "tg_url": "https://t.me/proxy?server=186.246.4.174&port=8443&secret=ddbd7949ea22934a3af773233bd1e6cd87"
+    },
+    {
+      "server": "ppl.vpnpplvpn.top",
+      "host": "ppl.vpnpplvpn.top",
+      "port": 8443,
+      "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
+      "type": "mtproto",
+      "country": "RU",
+      "ping_ms": 5,
+      "tg_url": "https://t.me/proxy?server=ppl.vpnpplvpn.top&port=8443&secret=ddbd7949ea22934a3af773233bd1e6cd87"
     },
     {
       "server": "51.158.187.113",
@@ -83,28 +103,8 @@
       "secret": "ddca11911c0de0faffec7edbada55cab1e",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 55,
+      "ping_ms": 59,
       "tg_url": "https://t.me/proxy?server=51.158.187.113&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e"
-    },
-    {
-      "server": "212.47.236.50",
-      "host": "212.47.236.50",
-      "port": 38443,
-      "secret": "ddca11911c0de0faffec7edbada55cab1e",
-      "type": "mtproto",
-      "country": "RU",
-      "ping_ms": 51,
-      "tg_url": "https://t.me/proxy?server=212.47.236.50&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e"
-    },
-    {
-      "server": "cdn.divpal.com",
-      "host": "cdn.divpal.com",
-      "port": 8443,
-      "secret": "dd71889eb517157210d61df330a5f11d95",
-      "type": "mtproto",
-      "country": "RU",
-      "ping_ms": 82,
-      "tg_url": "https://t.me/proxy?server=cdn.divpal.com&port=8443&secret=dd71889eb517157210d61df330a5f11d95"
     }
   ]
 }
