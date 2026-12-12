@@ -1,32 +1,20 @@
 [
   {
-    "server": "light.paperteapot.com",
-    "port": 443,
-    "secret": "eed09fb30e9ba945e3eb272875413c8c946c696768742e7061706572746561706f742e636f6d",
-    "type": "mtproto"
-  },
-  {
     "server": "54.93.154.243",
     "port": 443,
     "secret": "eea960c627c9977dcc34bf38a92785a1d97777772e6177732e636f6d",
     "type": "mtproto"
   },
   {
-    "server": "html.geo-cdn.ru",
+    "server": "host.white-dns.info",
     "port": 443,
-    "secret": "ee79e344818749bd7ac519130220c25d09",
+    "secret": "ee3e85aac6e7bcc0ba3847479bff8ef2a4",
     "type": "mtproto"
   },
   {
-    "server": "amsterdam.geodns.info",
+    "server": "vega.mishutkin.click",
     "port": 443,
-    "secret": "ee79e344818749bd7ac519130220c25d09",
-    "type": "mtproto"
-  },
-  {
-    "server": "mkima.davay.click",
-    "port": 443,
-    "secret": "ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b",
+    "secret": "ee345c73a3e29b1aedb2241db7f12058fd766567612e6d69736875746b696e2e636c69636b",
     "type": "mtproto"
   },
   {
@@ -54,9 +42,21 @@
     "type": "mtproto"
   },
   {
-    "server": "145.79.7.181",
+    "server": "cdn.divpal.com",
     "port": 8443,
-    "secret": "dd7fd89aa5690699c1375b20a11b6b75ba",
+    "secret": "dd71889eb517157210d61df330a5f11d95",
+    "type": "mtproto"
+  },
+  {
+    "server": "light.paperteapot.com",
+    "port": 443,
+    "secret": "eed09fb30e9ba945e3eb272875413c8c946c696768742e7061706572746561706f742e636f6d",
+    "type": "mtproto"
+  },
+  {
+    "server": "redflag.yazaebalsyadelatproxy.co.uk",
+    "port": 443,
+    "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a7a616562616c73796164656c617470726f78792e6363",
     "type": "mtproto"
   }
 ]
