@@ -18,15 +18,27 @@
     "type": "mtproto"
   },
   {
-    "server": "html.geo-cdn.ru",
+    "server": "mkima.davay.click",
     "port": 443,
-    "secret": "ee79e344818749bd7ac519130220c25d09",
+    "secret": "ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b",
     "type": "mtproto"
   },
   {
     "server": "host.white-dns.info",
     "port": 443,
     "secret": "ee3e85aac6e7bcc0ba3847479bff8ef2a4",
+    "type": "mtproto"
+  },
+  {
+    "server": "dns.dnsrender.info",
+    "port": 443,
+    "secret": "ee79e344818749bd7ac519130220c25d09",
+    "type": "mtproto"
+  },
+  {
+    "server": "cirrus.lite64.xyz",
+    "port": 443,
+    "secret": "eec656b30311471670aee8d5e41bd6bd836c69746536342e73697465",
     "type": "mtproto"
   },
   {
@@ -45,18 +57,6 @@
     "server": "51.158.187.113",
     "port": 38443,
     "secret": "ddca11911c0de0faffec7edbada55cab1e",
-    "type": "mtproto"
-  },
-  {
-    "server": "212.47.236.50",
-    "port": 38443,
-    "secret": "ddca11911c0de0faffec7edbada55cab1e",
-    "type": "mtproto"
-  },
-  {
-    "server": "cdn.divpal.com",
-    "port": 8443,
-    "secret": "dd71889eb517157210d61df330a5f11d95",
     "type": "mtproto"
   }
 ]
