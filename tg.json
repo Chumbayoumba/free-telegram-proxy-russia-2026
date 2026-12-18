@@ -18,6 +18,12 @@
     "type": "mtproto"
   },
   {
+    "server": "31.130.133.59",
+    "port": 443,
+    "secret": "ee79612e72754283dd67718731403044",
+    "type": "mtproto"
+  },
+  {
     "server": "redflag.yazaebalsyadelatproxy.co.uk",
     "port": 443,
     "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a7a616562616c73796164656c617470726f78792e6363",
@@ -36,9 +42,9 @@
     "type": "mtproto"
   },
   {
-    "server": "31.130.133.59",
+    "server": "host.white-dns.info",
     "port": 443,
-    "secret": "ee79612e72754283dd67718731403044",
+    "secret": "ee3e85aac6e7bcc0ba3847479bff8ef2a4",
     "type": "mtproto"
   },
   {
@@ -48,15 +54,9 @@
     "type": "mtproto"
   },
   {
-    "server": "186.246.4.174",
-    "port": 8443,
-    "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
-    "type": "mtproto"
-  },
-  {
-    "server": "ppl.vpnpplvpn.top",
-    "port": 8443,
-    "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
+    "server": "light.paperteapot.com",
+    "port": 443,
+    "secret": "eed09fb30e9ba945e3eb272875413c8c946c696768742e7061706572746561706f742e636f6d",
     "type": "mtproto"
   }
 ]
