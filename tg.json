@@ -18,45 +18,45 @@
     "type": "mtproto"
   },
   {
-    "server": "cirrus.lite64.xyz",
-    "port": 443,
-    "secret": "ee845ff639d9f01634c9f1c4dfb079b2926369727275732e6c69746536342e78797a",
-    "type": "mtproto"
-  },
-  {
     "server": "light.paperteapot.com",
     "port": 443,
     "secret": "eed09fb30e9ba945e3eb272875413c8c946c696768742e7061706572746561706f742e636f6d",
     "type": "mtproto"
   },
   {
-    "server": "amsterdam.geodns.info",
+    "server": "html.geo-cdn.ru",
     "port": 443,
     "secret": "ee79e344818749bd7ac519130220c25d09",
     "type": "mtproto"
   },
   {
-    "server": "186.246.4.174",
-    "port": 8443,
-    "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
+    "server": "fresco-geyser.driftquill.click",
+    "port": 443,
+    "secret": "ee9991cf136c504f3567fc8d3765529bfe6c69746536342e73697465",
     "type": "mtproto"
   },
   {
-    "server": "ppl.vpnpplvpn.top",
-    "port": 8443,
-    "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
+    "server": "cirrus.lite64.xyz",
+    "port": 443,
+    "secret": "ee845ff639d9f01634c9f1c4dfb079b2926369727275732e6c69746536342e78797a",
     "type": "mtproto"
   },
   {
-    "server": "51.158.187.113",
-    "port": 38443,
-    "secret": "ddca11911c0de0faffec7edbada55cab1e",
+    "server": "host.white-dns.info",
+    "port": 443,
+    "secret": "ee3e85aac6e7bcc0ba3847479bff8ef2a4",
     "type": "mtproto"
   },
   {
-    "server": "212.47.236.50",
-    "port": 38443,
-    "secret": "ddca11911c0de0faffec7edbada55cab1e",
+    "server": "mkima.davay.click",
+    "port": 443,
+    "secret": "ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b",
+    "type": "mtproto"
+  },
+  {
+    "server": "dns.dnsrender.info",
+    "port": 443,
+    "secret": "ee79e344818749bd7ac519130220c25d09",
     "type": "mtproto"
   }
 ]
