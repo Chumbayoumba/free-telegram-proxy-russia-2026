@@ -6,6 +6,12 @@
     "type": "mtproto"
   },
   {
+    "server": "html.geo-cdn.ru",
+    "port": 443,
+    "secret": "ee79e344818749bd7ac519130220c25d09",
+    "type": "mtproto"
+  },
+  {
     "server": "amsterdam.geodns.info",
     "port": 443,
     "secret": "ee79e344818749bd7ac519130220c25d09",
@@ -51,12 +57,6 @@
     "server": "pulse.mtp.mom",
     "port": 443,
     "secret": "eec2a574b834962003d0d0ecf7fe9071e1786170692e6f7a6f6e2e7275",
-    "type": "mtproto"
-  },
-  {
-    "server": "html.geo-cdn.ru",
-    "port": 443,
-    "secret": "ee79e344818749bd7ac519130220c25d09",
     "type": "mtproto"
   }
 ]
