@@ -1,6 +1,6 @@
 [
   {
-    "server": "amsterdam.geodns.info",
+    "server": "html.geo-cdn.ru",
     "port": 443,
     "secret": "ee79e344818749bd7ac519130220c25d09",
     "type": "mtproto"
