@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T19:07:07+00:00",
+  "updated": "2026-12-29T02:51:32+00:00",
   "country": "RU",
   "checked_from": "RU",
   "type": "mtproto",
@@ -7,13 +7,23 @@
   "source": "https://t.me/vnespiska",
   "proxies": [
     {
+      "server": "html.geo-cdn.ru",
+      "host": "html.geo-cdn.ru",
+      "port": 443,
+      "secret": "ee79e344818749bd7ac519130220c25d09",
+      "type": "mtproto",
+      "country": "RU",
+      "ping_ms": 68,
+      "tg_url": "https://t.me/proxy?server=html.geo-cdn.ru&port=443&secret=ee79e344818749bd7ac519130220c25d09"
+    },
+    {
       "server": "echo.lite64.xyz",
       "host": "echo.lite64.xyz",
       "port": 443,
       "secret": "ee236260970e6f0e824d88f8d443a912b46c69746536342e73697465",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 77,
+      "ping_ms": 121,
       "tg_url": "https://t.me/proxy?server=echo.lite64.xyz&port=443&secret=ee236260970e6f0e824d88f8d443a912b46c69746536342e73697465"
     },
     {
@@ -23,8 +33,18 @@
       "secret": "ee9991cf136c504f3567fc8d3765529bfe6c69746536342e73697465",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 60,
+      "ping_ms": 80,
       "tg_url": "https://t.me/proxy?server=fresco-geyser.driftquill.click&port=443&secret=ee9991cf136c504f3567fc8d3765529bfe6c69746536342e73697465"
+    },
+    {
+      "server": "cirrus.lite64.xyz",
+      "host": "cirrus.lite64.xyz",
+      "port": 443,
+      "secret": "eec656b30311471670aee8d5e41bd6bd836c69746536342e73697465",
+      "type": "mtproto",
+      "country": "RU",
+      "ping_ms": 77,
+      "tg_url": "https://t.me/proxy?server=cirrus.lite64.xyz&port=443&secret=eec656b30311471670aee8d5e41bd6bd836c69746536342e73697465"
     },
     {
       "server": "redflag.yazaebalsyadelatproxy.co.uk",
@@ -33,7 +53,7 @@
       "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 61,
+      "ping_ms": 60,
       "tg_url": "https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
     },
     {
@@ -57,24 +77,14 @@
       "tg_url": "https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a7a616562616c73796164656c617470726f78792e6363"
     },
     {
-      "server": "cirrus.lite64.xyz",
-      "host": "cirrus.lite64.xyz",
+      "server": "pulse.mtp.mom",
+      "host": "pulse.mtp.mom",
       "port": 443,
-      "secret": "ee845ff639d9f01634c9f1c4dfb079b2926369727275732e6c69746536342e78797a",
+      "secret": "eec2a574b834962003d0d0ecf7fe9071e1786170692e6f7a6f6e2e7275",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 61,
-      "tg_url": "https://t.me/proxy?server=cirrus.lite64.xyz&port=443&secret=ee845ff639d9f01634c9f1c4dfb079b2926369727275732e6c69746536342e78797a"
-    },
-    {
-      "server": "html.geo-cdn.ru",
-      "host": "html.geo-cdn.ru",
-      "port": 443,
-      "secret": "ee79e344818749bd7ac519130220c25d09",
-      "type": "mtproto",
-      "country": "RU",
-      "ping_ms": 178,
-      "tg_url": "https://t.me/proxy?server=html.geo-cdn.ru&port=443&secret=ee79e344818749bd7ac519130220c25d09"
+      "ping_ms": 245,
+      "tg_url": "https://t.me/proxy?server=pulse.mtp.mom&port=443&secret=eec2a574b834962003d0d0ecf7fe9071e1786170692e6f7a6f6e2e7275"
     },
     {
       "server": "light.paperteapot.com",
@@ -83,28 +93,18 @@
       "secret": "eed09fb30e9ba945e3eb272875413c8c946c696768742e7061706572746561706f742e636f6d",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 95,
+      "ping_ms": 75,
       "tg_url": "https://t.me/proxy?server=light.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946c696768742e7061706572746561706f742e636f6d"
     },
     {
-      "server": "186.246.4.174",
-      "host": "186.246.4.174",
-      "port": 8443,
-      "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
+      "server": "amsterdam.geodns.info",
+      "host": "amsterdam.geodns.info",
+      "port": 443,
+      "secret": "ee79e344818749bd7ac519130220c25d09",
       "type": "mtproto",
       "country": "RU",
-      "ping_ms": 8,
-      "tg_url": "https://t.me/proxy?server=186.246.4.174&port=8443&secret=ddbd7949ea22934a3af773233bd1e6cd87"
-    },
-    {
-      "server": "ppl.vpnpplvpn.top",
-      "host": "ppl.vpnpplvpn.top",
-      "port": 8443,
-      "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
-      "type": "mtproto",
-      "country": "RU",
-      "ping_ms": 74,
-      "tg_url": "https://t.me/proxy?server=ppl.vpnpplvpn.top&port=8443&secret=ddbd7949ea22934a3af773233bd1e6cd87"
+      "ping_ms": 222,
+      "tg_url": "https://t.me/proxy?server=amsterdam.geodns.info&port=443&secret=ee79e344818749bd7ac519130220c25d09"
     }
   ]
 }
