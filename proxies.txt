@@ -1,6 +1,6 @@
 # Free Telegram MTProto Proxy List 2026 — Russia
 # Checked from a Russian server. Format: host:port:secret
-# Updated: 2026-12-31T00:57:25+00:00
+# Updated: 2026-12-31T09:27:49+00:00
 # Fresh proxies every hour: https://t.me/+Si9-YyVaQTU1MjAy
 html.geo-cdn.ru:443:ee79e344818749bd7ac519130220c25d09
 mkima.davay.click:443:ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b
