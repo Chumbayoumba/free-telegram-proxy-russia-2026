@@ -6,21 +6,9 @@
     "type": "mtproto"
   },
   {
-    "server": "amsterdam.geodns.info",
-    "port": 443,
-    "secret": "ee79e344818749bd7ac519130220c25d09",
-    "type": "mtproto"
-  },
-  {
     "server": "echo.lite64.xyz",
     "port": 443,
     "secret": "ee236260970e6f0e824d88f8d443a912b46c69746536342e73697465",
-    "type": "mtproto"
-  },
-  {
-    "server": "fresco-geyser.driftquill.click",
-    "port": 443,
-    "secret": "ee9991cf136c504f3567fc8d3765529bfe6c69746536342e73697465",
     "type": "mtproto"
   },
   {
@@ -30,13 +18,13 @@
     "type": "mtproto"
   },
   {
-    "server": "redflag.yazaebalsyadelatproxy.uk",
+    "server": "redflag.yazaebalsyadelatproxy.co.uk",
     "port": 443,
-    "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a7a616562616c73796164656c617470726f78792e6363",
+    "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363",
     "type": "mtproto"
   },
   {
-    "server": "redflag.yazaebalsyadelatproxy.co.uk",
+    "server": "redflag.yazaebalsyadelatproxy.uk",
     "port": 443,
     "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a7a616562616c73796164656c617470726f78792e6363",
     "type": "mtproto"
@@ -48,15 +36,27 @@
     "type": "mtproto"
   },
   {
-    "server": "light.paperteapot.com",
-    "port": 443,
-    "secret": "eed09fb30e9ba945e3eb272875413c8c946c696768742e7061706572746561706f742e636f6d",
-    "type": "mtproto"
-  },
-  {
     "server": "186.246.4.174",
     "port": 8443,
     "secret": "ddbd7949ea22934a3af773233bd1e6cd87",
+    "type": "mtproto"
+  },
+  {
+    "server": "51.158.187.113",
+    "port": 38443,
+    "secret": "ddca11911c0de0faffec7edbada55cab1e",
+    "type": "mtproto"
+  },
+  {
+    "server": "212.47.236.50",
+    "port": 38443,
+    "secret": "ddca11911c0de0faffec7edbada55cab1e",
+    "type": "mtproto"
+  },
+  {
+    "server": "37.49.229.43",
+    "port": 8443,
+    "secret": "dd71889eb517157210d61df330a5f11d95",
     "type": "mtproto"
   }
 ]
